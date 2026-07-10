@@ -156,7 +156,7 @@ Retail-Data-Warehouse-Project
 
 ## Author
 
-**Yaswin Kumar N**
+**YaswinKumar N**
 
 Final Year B.E. Computer Science and Engineering (AI & ML)
 
