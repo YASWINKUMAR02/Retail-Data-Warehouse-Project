@@ -111,6 +111,8 @@ The dashboard includes:
 - Region-wise Sales
 - KPI Cards
 - Interactive Filters
+- <img width="1826" height="1044" alt="image" src="https://github.com/user-attachments/assets/e713c7ed-d97e-4c81-b721-f3b95b82f7df" />
+
 
 ---
 
